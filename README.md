@@ -37,7 +37,7 @@
     <img src="https://cdn.simpleicons.org/facebook/1877F2" width="45" height="45">
   </a>
 
-  <a href="https://t.me/@Th1asean">
+  <a href="https://t.me/Th1asean">
     <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="45" height="45">
   </a>
 
